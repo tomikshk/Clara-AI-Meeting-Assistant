@@ -1,1 +1,3 @@
-# Pytest fixtures & test configuration
+import pytest
+
+pytest_plugins: list[str] = []
